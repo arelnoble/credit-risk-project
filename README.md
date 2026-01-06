@@ -2,6 +2,9 @@
 
 This project is an end-to-end Machine Learning service that assesses the creditworthiness of a potential borrower. It predicts the probability of a customer defaulting on a loan based on their financial history.
 
+The dataset used for this project was sourced from Kaggle.
+* **Source:** [(Kaggle)](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
+
 ##  Tech Stack
 * **Model:** Scikit-Learn (XGBoost)
 * **Containerization:** Docker
